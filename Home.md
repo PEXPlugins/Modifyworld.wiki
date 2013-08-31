@@ -1,4 +1,4 @@
-Modifyworld is a very powerful PermissionsEx feature.  When enabled, it allows you very fine grained control over what players can do in your world, what will affect them, what items and blocks they are allowed to have, and what items or blocks they can use on other blocks and items (don't want them using a stone pickaxe on wood?  You can block it with modifyworld!).
+Modifyworld is a very powerful world modification plugin.  When enabled, it allows you very fine grained control over what players can do in your world, what will affect them, what items and blocks they are allowed to have, and what items or blocks they can use on other blocks and items (don't want them using a stone pickaxe on wood?  You can block it with modifyworld!).
 
 For example, a new player joins your server and you didn't notice it because you where AFK.  With the right permissions configuration for ModifyWorld, they will be unable to do anything unless you promote or change their group!
 
