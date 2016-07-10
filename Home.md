@@ -244,7 +244,7 @@ For item ID's that have metadata, using `:*` will cover all possible values for 
 </tr>
 <tr>
     <td><code>modifyworld.items.put.&lt;itemid&gt;.of.&lt;container&gt;</code></td>
-    <td>Player may take put items in containers, such as chests.</td>
+    <td>Player may put items in containers, such as chests.</td>
 </tr>
 
 </table>
